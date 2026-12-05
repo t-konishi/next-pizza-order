@@ -1,7 +1,9 @@
+import Link from "next/link";
+import QuantitySelector from "@/components/QuantitySelector";
 
 export default function Home() {
   return (
-    <main className="flex min-h-screen flex-col items-center justify-center gap-6">
+    <main className="flex flex-1 flex-col items-center justify-center gap-6 py-8">
       <h1 className="text-4xl font-bold">
         Next Pizza Order
       </h1>
@@ -14,9 +16,14 @@ export default function Home() {
         Next.js + Spring Boot + Oracle AI Database
       </p>
 
-      <button className="rounded-lg bg-red-600 px-6 py-3 text-white">
+      <Link
+        href="/pizzas"
+        className="rounded-lg bg-red-600 px-6 py-3 text-white"
+      >
         ピザメニュー
-      </button>
+      </Link>
+
+      <QuantitySelector unitPrice={1500} />
     </main>
   );
 }
