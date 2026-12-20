@@ -1,5 +1,4 @@
 import Link from "next/link";
-import QuantitySelector from "@/components/QuantitySelector";
 
 export default function Home() {
   return (
@@ -23,7 +22,6 @@ export default function Home() {
         ピザメニュー
       </Link>
 
-      <QuantitySelector unitPrice={1500} />
     </main>
   );
 }
